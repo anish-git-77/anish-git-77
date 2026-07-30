@@ -1,6 +1,6 @@
 # 💫 About Me:
  👋 Hi, I'm Md Anish<br><br>🎓 B.Tech CSE (AI & ML) Student  <br>💡 Passionate about Artificial Intelligence, Machine Learning & Problem Solving  <br>🚀 Building AI-based solutions like Job Recommendation Systems  <br>📚 Currently exploring Deep Learning, Optimization Techniques & Design of Algorithms  <br>🏋️ Gym enthusiast | Consistency > Motivation  
-
+ 
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Muhammad Anish) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)]([https://instagram.com/i_muhammad_anish](https://www.instagram.com/i_muhammad_anish?igsh=MWJjejlmMGJuaGpweA%3D%3D&utm_source=qr)) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Md Anish](https://www.linkedin.com/in/md-anish-586687302/)) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/_Md_Anish_) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Md Anish) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdanish772004@gmail.com) 
